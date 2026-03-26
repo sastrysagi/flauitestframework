@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>UiAutomation.Framework.Samples.LegacyAdapter</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\UiAutomation.Framework.Abstractions\UiAutomation.Framework.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\UiAutomation.Framework.Core\UiAutomation.Framework.Core.csproj" />
+    <ProjectReference Include="..\UiAutomation.Framework.Samples.Contracts\UiAutomation.Framework.Samples.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>UiAutomation.Framework.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UiAutomation.Framework.Abstractions\UiAutomation.Framework.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>
